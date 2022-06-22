@@ -1,7 +1,7 @@
 [Home](https://github.com/ha-jinwoo/aurora-back/wiki)
 
 Team
-+ [Commit Rule]()
++ [Commit Rule](https://github.com/Challengers-service/Challengers_back/wiki/Commit-Rule)
 + [Meeting Log]()
 
 Project Strategies
